@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: LingoFuse runtime
+    url: https://github.com/PassByYou888/LingoFuse
+    about: Cross-language IPC runtime and documentation
+  - name: LingoFuse-Tools
+    url: https://github.com/PassByYou888/LingoFuse-Tools
+    about: Interface generator (ABI, JSON ABI, MCP)
+  - name: Live gallery
+    url: https://passbyyou888.github.io/LingoFuse-Apps/
+    about: Browse the showcase with filters and search

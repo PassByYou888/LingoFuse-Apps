@@ -1,0 +1,46 @@
+# LingoFuse Apps — Showcase
+
+> Curated gallery of real applications built on LingoFuse, one cross-language IPC runtime.
+
+## Canonical links
+- Gallery (Chinese): https://passbyyou888.github.io/LingoFuse-Apps/
+- Gallery (English): https://passbyyou888.github.io/LingoFuse-Apps/en/
+- Repository: https://github.com/PassByYou888/LingoFuse-Apps
+- Runtime: https://github.com/PassByYou888/LingoFuse
+- Interface generator: https://github.com/PassByYou888/LingoFuse-Tools
+- Agent hub: https://github.com/PassByYou888/Z-AgentHub
+- Submit an app: https://github.com/PassByYou888/LingoFuse-Apps/issues/new?template=submit-app.yml
+
+## What is inside
+- 15 first-party application showcases plus one open community submission slot.
+- Categories: agents (3), TTS (4), ASR (4), vision (2), decision & translation (2), community (1).
+- Real screenshots from source repositories; missing covers are original watermark-free SVG artwork.
+- Static gallery built by tools/build_site.py; no runtime backend required.
+
+## Featured applications
+- Z-AgentHub: native LingoFuse server + desktop console; MCP, sessions, orchestration, multimodal, 16 official language clients. https://github.com/PassByYou888/Z-AgentHub
+- LingoFuse-Tools: one declaration generates 26 ABI, 29 JSON ABI and 26 MCP targets. https://github.com/PassByYou888/LingoFuse-Tools
+- Official agent client matrix: 17 client repositories across 16 languages.
+- TTS-LF: multi-engine TTS on ipc:tts with eight verified engines. https://github.com/PassByYou888/TTS-LF
+- zTTS-Kokoro: standalone Kokoro-82M v1.1 backend, 103 voices, 24 kHz. https://github.com/PassByYou888/zTTS-Kokoro
+- zTTS-MeloTTS: standalone MeloTTS Chinese backend. https://github.com/PassByYou888/zTTS-MeloTTS
+- zTTS-CosyVoice2: standalone CosyVoice2-0.5B zero-shot backend. https://github.com/PassByYou888/zTTS-CosyVoice2
+- zASR-SenseVoice: SenseVoiceSmall ASR service on ipc:asr. https://github.com/PassByYou888/zASR-SenseVoice
+- zASR-WhisperCPP: Whisper large-v3-turbo via whisper.cpp. https://github.com/PassByYou888/zASR-WhisperCPP
+- zASR-Qwen3-ASR: Qwen3-ASR 1.7B offline service. https://github.com/PassByYou888/zASR-Qwen3-ASR
+- zASR-FireRedASR2: FireRedASR2-AED single backend. https://github.com/PassByYou888/zASR-FireRedASR2
+- SAM3.Pascal: pure Pascal SAM3 client stack with C++ ggml/GGUF engine. https://github.com/PassByYou888/SAM3.Pascal
+- zCaption-LF: local image captioning on ipc:caption with seven models. https://github.com/PassByYou888/zCaption-LF
+- LayaForPascal: pure Pascal client stack for the Laya decision engine. https://github.com/PassByYou888/LayaForPascal
+- CTranslate2-LF: local English-Chinese translation node on ipc:ct2. https://github.com/PassByYou888/CTranslate2-LF
+- Additional zASR series: zASR-Whisper, zASR-sherpa-onnx, zASR-vosk-api.
+
+## Architecture summary
+- C ABI facade: Z.LingoFuse_Export.pas (cdecl exports, opaque handles, only Pointer / int64 / pansichar across the boundary).
+- Runtime: Z.LingoFuse_Core.pas (TLF_App, modes, argument memory, service lifecycle).
+- Transport: Z.Net.C4.LingoFuse.pas (TC40_LF_Service, TC40_LF_SendTunnel, TC40_LF_RecvTunnel, LF_Call bridge).
+- Named endpoints: ipc:tts, ipc:asr, ipc:caption, ipc:ct2, ipc:laya_service, sam3_api.
+- Generators: pascal_c_to_abi, pascal_c_to_json_abi, pascal_c_to_mcp.
+
+## License
+MIT for original gallery content. Project names, source and screenshots belong to their respective repositories. Vector artwork is original and watermark-free.

@@ -1,0 +1,72 @@
+name: Submit an app
+description: Add a project built with LingoFuse to the public showcase
+title: "[App] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your build! Please provide a public repository and a short factual description. Projects without screenshots are welcome — we can draw a vector cover.
+  - type: input
+    id: project_name
+    attributes:
+      label: Project name
+      placeholder: e.g. My LingoFuse Tool
+    validations:
+      required: true
+  - type: input
+    id: repo_url
+    attributes:
+      label: Public repository URL
+      placeholder: https://github.com/your-name/your-project
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Agents & tooling (agents)
+        - Text-to-speech (tts)
+        - Speech recognition (asr)
+        - Vision & captioning (vision)
+        - Decision engine or translation (decision)
+        - Community build / other (community)
+    validations:
+      required: true
+  - type: input
+    id: one_liner
+    attributes:
+      label: One-line description
+      placeholder: What does it do, and who is it for?
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: Language / tech tags
+      placeholder: e.g. Pascal, Python, C ABI, ipc:tts
+  - type: textarea
+    id: integration
+    attributes:
+      label: How does it use LingoFuse?
+      description: Mention the layer or endpoint (C ABI, JSON ABI, MCP, ipc:tts, ipc:asr, ipc:ct2, sam3_api, gateway, official client, etc.).
+      placeholder: Endpoint or unit names, plus one sentence about the integration.
+    validations:
+      required: true
+  - type: textarea
+    id: demo
+    attributes:
+      label: Demo and screenshots
+      description: Optional. Paste a screenshot, a release link or a short demo URL. Do not include private paths, credentials or personal data.
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Checklist
+      options:
+        - label: The repository is public and the project builds or runs.
+          required: true
+        - label: My description and screenshots contain no credentials, private paths or personal data.
+          required: true
+        - label: I own or have permission to share the attached assets.
+          required: true
