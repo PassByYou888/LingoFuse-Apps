@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111F"/><stop offset="0.55" stop-color="#0B1A2E"/><stop offset="1" stop-color="#0D2433"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#173A5E"/><stop offset="1" stop-color="#0B2036"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E4B63"/><stop offset="1" stop-color="#082334"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FB7185"/><stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#020712" flood-opacity="0.55"/>
+    </filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#7DD3FC" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg)"/>
+  <rect width="1280" height="800" fill="url(#grid)"/>
+  <circle cx="1120" cy="80" r="260" fill="#0EA5E9" opacity="0.10"/>
+  <circle cx="120" cy="740" r="240" fill="#14B8A6" opacity="0.09"/>
+
+  <g font-family="'Segoe UI', 'Microsoft YaHei', Arial, sans-serif">
+    <rect x="64" y="48" width="228" height="34" rx="17" fill="#0E2A3A" stroke="#22D3EE" stroke-opacity="0.55"/>
+    <text x="178" y="70" text-anchor="middle" fill="#67E8F9" font-size="16" font-weight="700" letter-spacing="1.8">VISION · LINGOFUSE IPC</text>
+    <text x="62" y="146" fill="#F8FAFC" font-size="62" font-weight="800" letter-spacing="-1.5">SAM3.Pascal</text>
+    <text x="64" y="190" fill="#A8C4DB" font-size="23">Text-prompt segmentation, from pixels to polygons.</text>
+
+    <!-- input card -->
+    <g filter="url(#shadow)">
+      <rect x="64" y="238" width="554" height="452" rx="26" fill="#0B1828" stroke="#284A68" stroke-width="1.5"/>
+    </g>
+    <text x="92" y="280" fill="#7DD3FC" font-size="15" font-weight="700" letter-spacing="2">INPUT IMAGE</text>
+    <rect x="92" y="300" width="498" height="322" rx="18" fill="url(#sky)"/>
+    <circle cx="460" cy="370" r="38" fill="#FDE68A" opacity="0.9"/>
+    <path d="M92 560 L210 430 L305 515 L390 420 L520 558 L590 490 L590 622 L92 622 Z" fill="#123B4E"/>
+    <path d="M92 590 L190 500 L290 575 L410 488 L590 610 L590 622 L92 622 Z" fill="#0B2B3B"/>
+    <rect x="92" y="560" width="498" height="62" fill="url(#lake)" opacity="0.95"/>
+    <g opacity="0.55" stroke="#67E8F9" stroke-width="2">
+      <path d="M130 580 H250"/><path d="M180 600 H310"/><path d="M390 588 H540"/><path d="M430 608 H560"/>
+    </g>
+    <!-- hiker silhouette -->
+    <g transform="translate(336 420)">
+      <circle cx="0" cy="-44" r="17" fill="url(#warm)"/>
+      <path d="M-14 -26 Q0 -34 14 -26 L20 30 L32 84 L14 90 L4 46 L-4 46 L-14 90 L-32 84 L-20 30 Z" fill="url(#warm)"/>
+      <path d="M12 -16 L54 8" stroke="#FDBA74" stroke-width="11" stroke-linecap="round"/>
+      <path d="M-16 -12 L-42 30" stroke="#FDBA74" stroke-width="10" stroke-linecap="round"/>
+    </g>
+    <rect x="288" y="362" width="116" height="202" rx="10" fill="none" stroke="#FBBF24" stroke-width="3" stroke-dasharray="10 8"/>
+    <rect x="282" y="334" width="112" height="28" rx="14" fill="#FBBF24"/>
+    <text x="338" y="354" text-anchor="middle" fill="#261704" font-size="14" font-weight="800">person · 0.98</text>
+    <rect x="106" y="624" width="286" height="46" rx="23" fill="#0F2536" stroke="#3B6A86"/>
+    <text x="126" y="654" fill="#E2F5FF" font-size="18" font-family="'Cascadia Code', Consolas, monospace">text prompt: "person"</text>
+
+    <!-- output card -->
+    <g filter="url(#shadow)">
+      <rect x="662" y="238" width="554" height="452" rx="26" fill="#0B1828" stroke="#284A68" stroke-width="1.5"/>
+    </g>
+    <text x="690" y="280" fill="#5EEAD4" font-size="15" font-weight="700" letter-spacing="2">MASK → GEOMETRY</text>
+    <rect x="690" y="300" width="498" height="322" rx="18" fill="#07131F" stroke="#12364C"/>
+    <g opacity="0.5" stroke="#164E63" stroke-width="1">
+      <path d="M690 380 H1188"/><path d="M690 460 H1188"/><path d="M690 540 H1188"/>
+      <path d="M790 300 V622"/><path d="M890 300 V622"/><path d="M990 300 V622"/><path d="M1090 300 V622"/>
+    </g>
+    <!-- mask silhouette -->
+    <g transform="translate(940 452)">
+      <path d="M-44 -98 C-20 -112 16 -108 34 -88 C52 -68 46 -38 32 -22 L74 12 C86 22 82 42 66 44 L26 42 L22 126 L6 174 L-16 174 L-8 112 L-36 112 L-56 172 L-82 162 L-64 88 L-80 36 C-88 8 -74 -26 -56 -46 C-52 -72 -58 -90 -44 -98 Z"
+            fill="url(#accent)" opacity="0.80" filter="url(#glow)"/>
+      <path d="M-44 -98 C-20 -112 16 -108 34 -88 C52 -68 46 -38 32 -22 L74 12 C86 22 82 42 66 44 L26 42 L22 126 L6 174 L-16 174 L-8 112 L-36 112 L-56 172 L-82 162 L-64 88 L-80 36 C-88 8 -74 -26 -56 -46 C-52 -72 -58 -90 -44 -98 Z"
+            fill="none" stroke="#ECFEFF" stroke-width="3"/>
+      <g fill="#FEF3C7" stroke="#0B1828" stroke-width="2">
+        <circle cx="-44" cy="-98" r="7"/><circle cx="34" cy="-88" r="7"/><circle cx="74" cy="12" r="7"/>
+        <circle cx="26" cy="42" r="7"/><circle cx="6" cy="174" r="7"/><circle cx="-56" cy="172" r="7"/>
+        <circle cx="-80" cy="36" r="7"/><circle cx="-52" cy="-44" r="7"/>
+      </g>
+    </g>
+    <rect x="708" y="318" width="132" height="30" rx="15" fill="#0E2A3A" stroke="#2DD4BF" stroke-opacity="0.6"/>
+    <text x="774" y="339" text-anchor="middle" fill="#99F6E4" font-size="14" font-weight="700">mask PNG</text>
+    <rect x="1032" y="572" width="132" height="30" rx="15" fill="#0E2A3A" stroke="#FBBF24" stroke-opacity="0.6"/>
+    <text x="1098" y="593" text-anchor="middle" fill="#FDE68A" font-size="14" font-weight="700">polygon · SVG</text>
+    <g font-family="'Cascadia Code', Consolas, monospace" font-size="15">
+      <rect x="690" y="634" width="152" height="38" rx="12" fill="#10283A" stroke="#2C5872"/>
+      <text x="766" y="659" text-anchor="middle" fill="#BAE6FD">sam3_text_segment</text>
+      <rect x="852" y="634" width="116" height="38" rx="12" fill="#10283A" stroke="#2C5872"/>
+      <text x="910" y="659" text-anchor="middle" fill="#BAE6FD">sam3_rich</text>
+      <rect x="978" y="634" width="210" height="38" rx="12" fill="#10283A" stroke="#2C5872"/>
+      <text x="1083" y="659" text-anchor="middle" fill="#BAE6FD">Z.Sam3.Geometry</text>
+    </g>
+
+    <text x="64" y="742" fill="#7C93AA" font-size="18">C++ ggml/GGUF engine · 6 Z.Sam3 client units · 61 Delphi &amp; Lazarus demos</text>
+    <text x="1216" y="742" text-anchor="end" fill="#5EEAD4" font-size="18" font-weight="700">ipc: sam3_api</text>
+  </g>
+</svg>

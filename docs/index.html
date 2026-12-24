@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LingoFuse 应用集锦</title>
+<meta name="description" content="LingoFuse 精选应用集锦：Z-AgentHub、TTS、ASR、SAM3、zCaption、Laya、CTranslate2 与社区作品。">
+<meta property="og:title" content="LingoFuse 应用集锦">
+<meta property="og:description" content="LingoFuse 精选应用集锦：Z-AgentHub、TTS、ASR、SAM3、zCaption、Laya、CTranslate2 与社区作品。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://passbyyou888.github.io/LingoFuse-Apps/">
+<meta property="og:image" content="https://passbyyou888.github.io/LingoFuse-Apps/assets/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://passbyyou888.github.io/LingoFuse-Apps/">
+<link rel="alternate" hreflang="zh-CN" href="https://passbyyou888.github.io/LingoFuse-Apps/">
+<link rel="alternate" hreflang="en" href="https://passbyyou888.github.io/LingoFuse-Apps/en/">
+<link rel="alternate" hreflang="x-default" href="https://passbyyou888.github.io/LingoFuse-Apps/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><span class="brand-mark">LF</span><span>LingoFuse <span style="color:#7dd3fc">Apps</span></span></a>
+    <nav class="nav-links"><a href="#gallery">应用集锦</a><a href="#architecture">架构</a><a href="#quickstart">快速开始</a><a href="#submit">投稿</a></nav>
+    <div class="nav-right">
+      <a class="pill-link" href="https://github.com/PassByYou888/LingoFuse-Apps" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="lang" href="en/index.html">EN</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">LINGOFUSE 生态 · 精选应用集锦</span>
+          <h1>一个运行时，<br><span class="grad">长出真实应用。</span></h1>
+          <p class="hero-desc">这里收录已经在跑、能编译、有演示的 LingoFuse 应用：从智能体中枢到语音、视觉、决策引擎和翻译节点。它们用不同语言书写，却通过同一个 IPC 运行时彼此通话。</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#gallery">浏览应用 ↓</a>
+            <a class="btn btn-warm" href="https://github.com/PassByYou888/LingoFuse-Apps/issues/new?template=submit-app.yml" target="_blank" rel="noopener">提交你的作品 ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/PassByYou888/LingoFuse-Apps" target="_blank" rel="noopener">GitHub 仓库</a>
+          </div>
+        </div>
+        <div>
+          <div class="hero-visual">
+<svg viewBox="0 0 620 620" role="img" aria-label="LingoFuse core connected to six application categories">
+  <defs>
+    <radialGradient id="hg1" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".34"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hg2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#818cf8" stop-opacity=".30"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hcore" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <filter id="hs" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#020611" flood-opacity=".65"/>
+    </filter>
+    <filter id="hglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="310" cy="310" r="290" fill="url(#hg1)"/>
+  <circle cx="440" cy="140" r="190" fill="url(#hg2)"/>
+  <circle cx="310" cy="310" r="236" fill="none" stroke="#38bdf8" stroke-opacity=".18" stroke-width="1.5"/>
+  <circle cx="310" cy="310" r="174" fill="none" stroke="#22d3ee" stroke-opacity=".2" stroke-width="1.5" stroke-dasharray="6 11"/>
+  <g stroke="#38bdf8" stroke-opacity=".42" stroke-width="2">
+    <path d="M310 310 L310 105"/><path d="M310 310 L490 220"/><path d="M310 310 L490 448"/>
+    <path d="M310 310 L310 520"/><path d="M310 310 L130 448"/><path d="M310 310 L130 220"/>
+  </g>
+  <g font-family="'Segoe UI','Microsoft YaHei',Arial,sans-serif" text-anchor="middle">
+    <!-- nodes -->
+    <g filter="url(#hs)">
+      <rect x="220" y="30" width="180" height="62" rx="19" fill="#0d2236" stroke="#38bdf8" stroke-width="1.5"/>
+      <text x="310" y="58" fill="#f8fafc" font-size="18" font-weight="800">Agents</text>
+      <text x="310" y="79" fill="#7dd3fc" font-size="11.5">Z-AgentHub · MCP</text>
+
+      <rect x="430" y="170" width="168" height="62" rx="19" fill="#1b1733" stroke="#a78bfa" stroke-width="1.5"/>
+      <text x="514" y="198" fill="#f8fafc" font-size="18" font-weight="800">TTS</text>
+      <text x="514" y="219" fill="#c4b5fd" font-size="11.5">ipc:tts · WAV</text>
+
+      <rect x="430" y="400" width="168" height="62" rx="19" fill="#0b2730" stroke="#2dd4bf" stroke-width="1.5"/>
+      <text x="514" y="428" fill="#f8fafc" font-size="18" font-weight="800">ASR</text>
+      <text x="514" y="449" fill="#5eead4" font-size="11.5">ipc:asr · transcripts</text>
+
+      <rect x="220" y="492" width="180" height="62" rx="19" fill="#0e2038" stroke="#60a5fa" stroke-width="1.5"/>
+      <text x="310" y="520" fill="#f8fafc" font-size="18" font-weight="800">Vision</text>
+      <text x="310" y="541" fill="#93c5fd" font-size="11.5">SAM3 · zCaption</text>
+
+      <rect x="22" y="400" width="168" height="62" rx="19" fill="#241d12" stroke="#fbbf24" stroke-width="1.5"/>
+      <text x="106" y="428" fill="#f8fafc" font-size="18" font-weight="800">Decision</text>
+      <text x="106" y="449" fill="#fde68a" font-size="11.5">Laya · 250 demos</text>
+
+      <rect x="22" y="170" width="168" height="62" rx="19" fill="#241422" stroke="#fb7185" stroke-width="1.5"/>
+      <text x="106" y="198" fill="#f8fafc" font-size="18" font-weight="800">Translate</text>
+      <text x="106" y="219" fill="#fecdd3" font-size="11.5">ipc:ct2 · OPUS-MT</text>
+    </g>
+    <!-- core -->
+    <g filter="url(#hs)">
+      <circle cx="310" cy="310" r="98" fill="#08192a" stroke="url(#hcore)" stroke-width="3"/>
+      <circle cx="310" cy="310" r="80" fill="none" stroke="#22d3ee" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 8"/>
+      <circle cx="310" cy="310" r="10" fill="#5eead4" filter="url(#hglow)"/>
+      <text x="310" y="302" fill="#f8fafc" font-size="27" font-weight="900">LingoFuse</text>
+      <text x="310" y="328" fill="#7dd3fc" font-size="12.5" font-family="'Cascadia Code',Consolas,monospace">LF_Call · C ABI</text>
+      <text x="310" y="351" fill="#a5b4fc" font-size="11.5" font-weight="800" letter-spacing="1.2">ONE RUNTIME</text>
+    </g>
+  </g>
+</svg>
+</div>
+          <div class="hero-caption">同一个内核，不同形态的应用</div>
+        </div>
+      </div>
+      <div class="stats"><div class="stat"><b>15</b><span>个精选项目</span></div><div class="stat"><b>6</b><span>大分类</span></div><div class="stat"><b>16</b><span>种语言</span></div><div class="stat"><b>1</b><span>个运行时</span></div></div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">EXPLORE THE GALLERY</span>
+        <h2>按分类浏览应用</h2>
+        <p class="section-desc">点开卡片直达源码仓库。截图来自项目真实演示；缺图项目使用无水印矢量插画，保持同一套视觉语言。</p>
+      </div>
+      <div class="controls">
+        <div class="filters"><button class="chip active" type="button" data-filter="all">全部<span class="cnt">16</span></button><button class="chip" type="button" data-filter="agents">智能体与工具链<span class="cnt">3</span></button><button class="chip" type="button" data-filter="tts">语音合成<span class="cnt">4</span></button><button class="chip" type="button" data-filter="asr">语音识别<span class="cnt">4</span></button><button class="chip" type="button" data-filter="vision">视觉与图像描述<span class="cnt">2</span></button><button class="chip" type="button" data-filter="decision">决策与翻译<span class="cnt">2</span></button><button class="chip" type="button" data-filter="community">社区作品<span class="cnt">1</span></button></div>
+        <div class="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9ab2ca" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          <input id="search" type="search" placeholder="搜索应用、端点或技术关键词…" aria-label="搜索应用、端点或技术关键词…">
+        </div>
+      </div>
+      <div class="result-line"><span>显示 <b id="count">16</b> / 16 个项目</span></div>
+      <div class="grid" id="grid">
+      <article class="card" data-cat="agents" data-search="z-agenthub 智能体应用中枢 原生 lingofuse 服务端 + 桌面控制台：mcp、会话、任务编排、多模态输入与 16 种语言官方客户端统一接入。 智能体与工具链 z-agenthub agent runtime mcp desktop gui python + pascal">
+        <div class="card-media">
+          <img src="assets/shots/z-agenthub.png" alt="Z-AgentHub 智能体应用中枢" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#FBBF24"></i>智能体与工具链</span>
+            <span class="badge-right">110/110 测试</span>
+          </div>
+          <h3 class="card-title">Z-AgentHub 智能体应用中枢</h3>
+          <p class="card-desc">原生 LingoFuse 服务端 + 桌面控制台：MCP、会话、任务编排、多模态输入与 16 种语言官方客户端统一接入。</p>
+          <div class="tags"><span class="tag">Agent runtime</span><span class="tag">MCP</span><span class="tag">desktop GUI</span><span class="tag">Python + Pascal</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/Z-AgentHub" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="agents" data-search="lingofuse-tools 接口生成层 一份 pascal 单元或 c 头文件，生成 26 abi、29 json abi、26 mcp 目标，以及配套测试、构建脚本和文档。 智能体与工具链 lingofuse-tools codegen 26 abi 29 json abi 26 mcp">
+        <div class="card-media">
+          <img src="assets/covers/lingofuse-tools.svg" alt="LingoFuse-Tools 接口生成层" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#FBBF24"></i>智能体与工具链</span>
+            <span class="badge-right">一份声明 · 零漂移</span>
+          </div>
+          <h3 class="card-title">LingoFuse-Tools 接口生成层</h3>
+          <p class="card-desc">一份 Pascal 单元或 C 头文件，生成 26 ABI、29 JSON ABI、26 MCP 目标，以及配套测试、构建脚本和文档。</p>
+          <div class="tags"><span class="tag">Codegen</span><span class="tag">26 ABI</span><span class="tag">29 JSON ABI</span><span class="tag">26 MCP</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/LingoFuse-Tools" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="agents" data-search="官方多语言 agent 客户端矩阵 17 个官方客户端仓库、16 种语言，共享 z-agenthub 的会话状态、工具注册表与同一套 json 契约。 智能体与工具链 agent-clients pascal python c++ 16 languages">
+        <div class="card-media">
+          <img src="assets/covers/agent-clients.svg" alt="官方多语言 Agent 客户端矩阵" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#FBBF24"></i>智能体与工具链</span>
+            <span class="badge-right">17 仓库 · 16 语言</span>
+          </div>
+          <h3 class="card-title">官方多语言 Agent 客户端矩阵</h3>
+          <p class="card-desc">17 个官方客户端仓库、16 种语言，共享 Z-AgentHub 的会话状态、工具注册表与同一套 JSON 契约。</p>
+          <div class="tags"><span class="tag">Pascal</span><span class="tag">Python</span><span class="tag">C++</span><span class="tag">16 languages</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/Z-AgentHub#official-clients" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="tts" data-search="tts-lf 多引擎语音合成节点 挂在 ipc:tts 的统一语音合成服务：统一的 text / engine / voice / speed 接口，8 个引擎已验证，输出 wav，自带 pascal 客户端与 lcl 演示。 语音合成 tts-lf ipc:tts 8 engines wav lazarus lcl">
+        <div class="card-media">
+          <img src="assets/shots/tts-lf.jpg" alt="TTS-LF 多引擎语音合成节点" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#A78BFA"></i>语音合成</span>
+            <span class="badge-right">8 引擎已启用</span>
+          </div>
+          <h3 class="card-title">TTS-LF 多引擎语音合成节点</h3>
+          <p class="card-desc">挂在 ipc:tts 的统一语音合成服务：统一的 text / engine / voice / speed 接口，8 个引擎已验证，输出 WAV，自带 Pascal 客户端与 LCL 演示。</p>
+          <div class="tags"><span class="tag">ipc:tts</span><span class="tag">8 engines</span><span class="tag">WAV</span><span class="tag">Lazarus LCL</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/TTS-LF" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="tts" data-search="ztts-kokoro 独立单后端 kokoro-82m v1.1 多语言 onnx：103 个说话人、24 khz，cpu 即可推理，通过 ipc:tts 对外服务。 语音合成 ztts-kokoro kokoro-82m 103 voices cpu onnx">
+        <div class="card-media">
+          <img src="assets/covers/ztts-kokoro.svg" alt="zTTS-Kokoro 独立单后端" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#A78BFA"></i>语音合成</span>
+            <span class="badge-right">10/10 自检</span>
+          </div>
+          <h3 class="card-title">zTTS-Kokoro 独立单后端</h3>
+          <p class="card-desc">Kokoro-82M v1.1 多语言 ONNX：103 个说话人、24 kHz，CPU 即可推理，通过 ipc:tts 对外服务。</p>
+          <div class="tags"><span class="tag">Kokoro-82M</span><span class="tag">103 voices</span><span class="tag">CPU</span><span class="tag">ONNX</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zTTS-Kokoro" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="tts" data-search="ztts-melotts 中文合成 独立 melotts 中文后端：cpu / cuda 双路径，带响应式 webui、批量文本合成与 pascal 10 项自检。 语音合成 ztts-melotts melotts chinese webui batch">
+        <div class="card-media">
+          <img src="assets/shots/ztts-melotts.jpg" alt="zTTS-MeloTTS 中文合成" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#A78BFA"></i>语音合成</span>
+            <span class="badge-right">CPU + CUDA</span>
+          </div>
+          <h3 class="card-title">zTTS-MeloTTS 中文合成</h3>
+          <p class="card-desc">独立 MeloTTS 中文后端：CPU / CUDA 双路径，带响应式 WebUI、批量文本合成与 Pascal 10 项自检。</p>
+          <div class="tags"><span class="tag">MeloTTS</span><span class="tag">Chinese</span><span class="tag">WebUI</span><span class="tag">Batch</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zTTS-MeloTTS" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="tts" data-search="ztts-cosyvoice2 零样本克隆 独立 cosyvoice2-0.5b 后端：内置参考音色可直接文本合成，也支持参考音频 + 文本的零样本克隆，带 linux 脚本。 语音合成 ztts-cosyvoice2 cosyvoice2 zero-shot 24 khz linux scripts">
+        <div class="card-media">
+          <img src="assets/shots/ztts-cosyvoice2.jpg" alt="zTTS-CosyVoice2 零样本克隆" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#A78BFA"></i>语音合成</span>
+            <span class="badge-right">24 kHz WAV</span>
+          </div>
+          <h3 class="card-title">zTTS-CosyVoice2 零样本克隆</h3>
+          <p class="card-desc">独立 CosyVoice2-0.5B 后端：内置参考音色可直接文本合成，也支持参考音频 + 文本的零样本克隆，带 Linux 脚本。</p>
+          <div class="tags"><span class="tag">CosyVoice2</span><span class="tag">Zero-shot</span><span class="tag">24 kHz</span><span class="tag">Linux scripts</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zTTS-CosyVoice2" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="asr" data-search="zasr-sensevoice 多语种识别 独立 sensevoicesmall 服务：自动语种检测、逆文本正则化、情绪与音频事件标签，带 webui、批量转写与 pascal 客户端。 语音识别 zasr-sensevoice sensevoicesmall ipc:asr emotion tags cpu/cuda">
+        <div class="card-media">
+          <img src="assets/shots/zasr-sensevoice.jpg" alt="zASR-SenseVoice 多语种识别" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#2DD4BF"></i>语音识别</span>
+            <span class="badge-right">10/10 自检</span>
+          </div>
+          <h3 class="card-title">zASR-SenseVoice 多语种识别</h3>
+          <p class="card-desc">独立 SenseVoiceSmall 服务：自动语种检测、逆文本正则化、情绪与音频事件标签，带 WebUI、批量转写与 Pascal 客户端。</p>
+          <div class="tags"><span class="tag">SenseVoiceSmall</span><span class="tag">ipc:asr</span><span class="tag">Emotion tags</span><span class="tag">CPU/CUDA</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zASR-SenseVoice" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="asr" data-search="zasr-whispercpp 离线转写 whisper large-v3-turbo ggml 通过 whisper.cpp 离线执行：cpu f16、内置音频解码，返回置信度与段时间戳。 语音识别 zasr-whispercpp whisper.cpp 100+ languages cpu f16 timestamps">
+        <div class="card-media">
+          <img src="assets/shots/zasr-whispercpp.jpg" alt="zASR-WhisperCPP 离线转写" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#2DD4BF"></i>语音识别</span>
+            <span class="badge-right">101 语言选项</span>
+          </div>
+          <h3 class="card-title">zASR-WhisperCPP 离线转写</h3>
+          <p class="card-desc">Whisper large-v3-turbo GGML 通过 whisper.cpp 离线执行：CPU f16、内置音频解码，返回置信度与段时间戳。</p>
+          <div class="tags"><span class="tag">whisper.cpp</span><span class="tag">100+ languages</span><span class="tag">CPU f16</span><span class="tag">Timestamps</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zASR-WhisperCPP" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="asr" data-search="zasr-qwen3-asr 1.7b qwen3-asr 1.7b 离线服务：30+ 语言、自动语种检测与上下文提示，cpu / cuda 双路径验证，统一 ipc:asr 契约。 语音识别 zasr-qwen3 qwen3-asr 30+ languages context prompt pytorch">
+        <div class="card-media">
+          <img src="assets/shots/zasr-qwen3.jpg" alt="zASR-Qwen3-ASR 1.7B" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#2DD4BF"></i>语音识别</span>
+            <span class="badge-right">30+ 语言</span>
+          </div>
+          <h3 class="card-title">zASR-Qwen3-ASR 1.7B</h3>
+          <p class="card-desc">Qwen3-ASR 1.7B 离线服务：30+ 语言、自动语种检测与上下文提示，CPU / CUDA 双路径验证，统一 ipc:asr 契约。</p>
+          <div class="tags"><span class="tag">Qwen3-ASR</span><span class="tag">30+ languages</span><span class="tag">Context prompt</span><span class="tag">PyTorch</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zASR-Qwen3-ASR" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="asr" data-search="zasr-fireredasr2 fireredasr2-aed 单后端：普通话、20+ 方言口音、英语与中英混说，带批量转写与 cpu / cuda 自检。 语音识别 zasr-firered fireredasr2 dialects code-switching batch">
+        <div class="card-media">
+          <img src="assets/shots/zasr-firered.jpg" alt="zASR-FireRedASR2" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#2DD4BF"></i>语音识别</span>
+            <span class="badge-right">20+ 方言口音</span>
+          </div>
+          <h3 class="card-title">zASR-FireRedASR2</h3>
+          <p class="card-desc">FireRedASR2-AED 单后端：普通话、20+ 方言口音、英语与中英混说，带批量转写与 CPU / CUDA 自检。</p>
+          <div class="tags"><span class="tag">FireRedASR2</span><span class="tag">Dialects</span><span class="tag">Code-switching</span><span class="tag">Batch</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zASR-FireRedASR2" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <div class="extras" data-extra="asr">同系列还有：<a href="https://github.com/PassByYou888/zASR-Whisper" target="_blank" rel="noopener">zASR-Whisper</a><a href="https://github.com/PassByYou888/zASR-sherpa-onnx" target="_blank" rel="noopener">zASR-sherpa-onnx</a><a href="https://github.com/PassByYou888/zASR-vosk-api" target="_blank" rel="noopener">zASR-vosk-api</a></div>
+      <article class="card" data-cat="vision" data-search="sam3.pascal 概念分割 纯 pascal 客户端栈 + c++ ggml/gguf 推理引擎：文本 / 点 / 框提示分割，6 个 z.sam3 单元、61 个 delphi &amp; lazarus 演示。 视觉与图像描述 sam3 sam3 6 client units 61 demos ipc sam3_api">
+        <div class="card-media">
+          <img src="assets/covers/sam3.svg" alt="SAM3.Pascal 概念分割" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#38BDF8"></i>视觉与图像描述</span>
+            <span class="badge-right">59 张实拍截图</span>
+          </div>
+          <h3 class="card-title">SAM3.Pascal 概念分割</h3>
+          <p class="card-desc">纯 Pascal 客户端栈 + C++ ggml/GGUF 推理引擎：文本 / 点 / 框提示分割，6 个 Z.Sam3 单元、61 个 Delphi &amp; Lazarus 演示。</p>
+          <div class="tags"><span class="tag">SAM3</span><span class="tag">6 client units</span><span class="tag">61 demos</span><span class="tag">ipc sam3_api</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/SAM3.Pascal" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="vision" data-search="zcaption-lf 本地图生文 ipc:caption 图生文服务：florence-2、blip、ofa-cn、mplug 七个模型，中英文一句话描述，cli / studio / compare 三个演示。 视觉与图像描述 zcaption florence-2 blip ofa-cn mplug">
+        <div class="card-media">
+          <img src="assets/shots/zcaption.jpg" alt="zCaption-LF 本地图生文" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#38BDF8"></i>视觉与图像描述</span>
+            <span class="badge-right">7 模型 · 18/18 冒烟</span>
+          </div>
+          <h3 class="card-title">zCaption-LF 本地图生文</h3>
+          <p class="card-desc">ipc:caption 图生文服务：Florence-2、BLIP、OFA-CN、mPLUG 七个模型，中英文一句话描述，CLI / Studio / Compare 三个演示。</p>
+          <div class="tags"><span class="tag">Florence-2</span><span class="tag">BLIP</span><span class="tag">OFA-CN</span><span class="tag">mPLUG</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zCaption-LF" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="decision" data-search="layaforpascal 决策引擎 laya 决策引擎的纯 pascal 客户端栈：8 个核心单元、lingofuse ipc / http 桥接，覆盖统计、运筹、排程与政务的 250 个演示。 决策与翻译 laya decision engine 8 units 250 demos ipc + http">
+        <div class="card-media">
+          <img src="assets/shots/laya.png" alt="LayaForPascal 决策引擎" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#FB7185"></i>决策与翻译</span>
+            <span class="badge-right">250 个演示</span>
+          </div>
+          <h3 class="card-title">LayaForPascal 决策引擎</h3>
+          <p class="card-desc">Laya 决策引擎的纯 Pascal 客户端栈：8 个核心单元、LingoFuse IPC / HTTP 桥接，覆盖统计、运筹、排程与政务的 250 个演示。</p>
+          <div class="tags"><span class="tag">Decision engine</span><span class="tag">8 units</span><span class="tag">250 demos</span><span class="tag">IPC + HTTP</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/LayaForPascal" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="decision" data-search="ctranslate2-lf 本地翻译 ctranslate2 4.9.4 + opus-mt 英中 / 中英翻译节点 ipc:ct2：cpu / cuda 后端可选，c++ 服务端与 pascal / lazarus 客户端。 决策与翻译 ctranslate2 ctranslate2 opus-mt cpu/cuda ipc:ct2">
+        <div class="card-media">
+          <img src="assets/shots/ctranslate2.jpg" alt="CTranslate2-LF 本地翻译" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#FB7185"></i>决策与翻译</span>
+            <span class="badge-right">8/8 自检通过</span>
+          </div>
+          <h3 class="card-title">CTranslate2-LF 本地翻译</h3>
+          <p class="card-desc">CTranslate2 4.9.4 + OPUS-MT 英中 / 中英翻译节点 ipc:ct2：CPU / CUDA 后端可选，C++ 服务端与 Pascal / Lazarus 客户端。</p>
+          <div class="tags"><span class="tag">CTranslate2</span><span class="tag">OPUS-MT</span><span class="tag">CPU/CUDA</span><span class="tag">ipc:ct2</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/CTranslate2-LF" target="_blank" rel="noopener">
+            <span>查看仓库</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card community" data-cat="community" data-search="你的项目在这里 用 lingofuse 做的应用、绑定、工具、demo 或实验都可以上墙；不要求成熟产品，提交仓库链接与一句话说明即可，没有图我们会画。 社区作品 community open call issue template community">
+        <div class="card-media">
+          <img src="assets/covers/community.svg" alt="你的项目在这里" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#F472B6"></i>社区作品</span>
+            <span class="badge-right">开放投稿</span>
+          </div>
+          <h3 class="card-title">你的项目在这里</h3>
+          <p class="card-desc">用 LingoFuse 做的应用、绑定、工具、Demo 或实验都可以上墙；不要求成熟产品，提交仓库链接与一句话说明即可，没有图我们会画。</p>
+          <div class="tags"><span class="tag">Open call</span><span class="tag">Issue template</span><span class="tag">Community</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/LingoFuse-Apps/issues/new?template=submit-app.yml" target="_blank" rel="noopener">
+            <span>打开投稿模板</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      </div>
+      <div class="empty" id="empty">没有匹配的项目，换个关键词试试。</div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="architecture">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">UNDER THE HOOD</span>
+        <h2>为什么这些应用能互相通话？</h2>
+        <p class="section-desc">它们共用 LingoFuse 的三层：扁平 C ABI 门面、应用运行时和 C4 隧道传输。Pascal 写一次服务，Python、C++、C#、TypeScript、Go、Rust…… 用同一套 JSON 信封调用。</p>
+      </div>
+      <div class="arch-panel">
+        <div class="flow">
+          <div class="flow-box"><h4>Applications</h4><div class="flow-items"><span>Z-AgentHub</span><span>TTS-LF</span><span>zASR-*</span><span>SAM3.Pascal</span><span>LayaForPascal</span><span>zCaption-LF</span><span>CTranslate2-LF</span></div></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-box"><h4>LingoFuse runtime</h4><div class="flow-items"><span>Z.LingoFuse_Export.pas</span><span>Z.LingoFuse_Core.pas</span><span>Z.Net.C4.LingoFuse.pas</span></div><p style="margin-top:10px">C ABI facade · TLF_App runtime · C4 tunnel transport · LF_Call bridge</p></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-box"><h4>Clients</h4><div class="flow-items"><span>Pascal</span><span>Python</span><span>C++</span><span>C#</span><span>TypeScript</span><span>Go</span><span>Rust</span><span>16 languages</span></div></div>
+        </div>
+        <div class="arch-cards"><div class="arch-card"><div class="num">01 · C ABI 门面</div><h3><code>Z.LingoFuse_Export.pas</code></h3><p>所有跨语言接口只传 Pointer / int64 / pansichar，不传记录体、不传对象、不传托管字符串；cdecl 导出配合不透明句柄，让任何语言都能做 FFI。</p></div><div class="arch-card"><div class="num">02 · 应用运行时</div><h3><code>Z.LingoFuse_Core.pas</code></h3><p>TLF_App 管理模式、参数内存工具与服务生命周期；每个业务能力注册成命名端点，调用方只需要知道端点名和 API 名。</p></div><div class="arch-card"><div class="num">03 · C4 隧道传输</div><h3><code>Z.Net.C4.LingoFuse.pas</code></h3><p>TC40_LF_Service、TC40_LF_SendTunnel、TC40_LF_RecvTunnel 承担本机与跨进程通信；客户端通过 LF_Call 发二进制请求，拿回 JSON 结果和 PNG / WAV 产物。</p></div></div>
+        <div class="toolchain">
+          <div class="toolchain-title">接口生成层 · LingoFuse-Tools<small>一份声明，零 IDL，零漂移</small></div>
+          <div class="toolchain-steps"><div class="toolchain-step"><b>pascal_c_to_abi</b>26 个 ABI 目标</div><div class="toolchain-step"><b>pascal_c_to_json_abi</b>29 个 JSON ABI 目标</div><div class="toolchain-step"><b>pascal_c_to_mcp</b>26 个 MCP 目标</div></div>
+        </div>
+        <div class="endpoint-note">
+          <b style="color:#9ec9e5;font-weight:700">已落地的服务端点:</b>
+          <code>ipc:tts</code><code>ipc:asr</code><code>ipc:caption</code><code>ipc:ct2</code><code>ipc:laya_service</code><code>sam3_api</code>
+          <span>· 原生端点，无需把推理引擎塞进业务程序</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="quickstart">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">QUICKSTART</span>
+        <h2>三步把能力接进任意语言</h2>
+      </div>
+      <div class="steps-grid"><div class="step"><div class="step-num">1</div><h3>克隆地基</h3><p>拉下 LingoFuse 与 LingoFuse-Tools。前者是跨语言 IPC 运行时，后者负责从一份声明生成全部目标语言的调用代码、测试、构建脚本和文档。</p><pre class="code">git clone https://github.com/PassByYou888/LingoFuse
+git clone https://github.com/PassByYou888/LingoFuse-Tools</pre></div><div class="step"><div class="step-num">2</div><h3>生成接口</h3><p>按需要运行 pascal_c_to_abi、pascal_c_to_json_abi 或 pascal_c_to_mcp。改动声明后重新生成，所有目标一起刷新，不存在某个语言版本忘记同步。</p><pre class="code">pascal_c_to_abi
+pascal_c_to_json_abi
+pascal_c_to_mcp</pre></div><div class="step"><div class="step-num">3</div><h3>注册端点，开始调用</h3><p>服务启动后挂在命名端点上；任意语言的客户端通过 LingoFuse 的 JSON 信封调用。调用方不必链接推理引擎 DLL，也不用关心后端是 Python、C++ 还是 Pascal。</p><pre class="code">ipc:tts       统一语音合成
+ipc:asr       统一语音识别
+ipc:caption   图生文
+ipc:ct2       英中 / 中英翻译</pre></div></div>
+    </div>
+  </section>
+
+  <section id="submit">
+    <div class="wrap">
+      <div class="submit-panel">
+        <div>
+          <span class="kicker" style="border-color:rgba(251,113,133,.4);color:#fecdd3;background:rgba(48,20,35,.55)">COMMUNITY · OPEN CALL</span>
+          <h2>你也在用 LingoFuse 做东西？</h2>
+          <p class="section-desc">不需要是成熟产品。一个 CLI、一个插件、一个多语言绑定、一个奇怪的实验，都可以上墙。给出公开仓库链接、一句话说明和一张截图即可；没有截图，我们会为它画一张。</p>
+          <div class="submit-actions">
+            <a class="btn btn-warm" href="https://github.com/PassByYou888/LingoFuse-Apps/issues/new?template=submit-app.yml" target="_blank" rel="noopener">打开投稿 Issue 模板 ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/PassByYou888/LingoFuse-Apps" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <div class="submit-note">本页不虚构用户案例；社区作品均以真实仓库与公开链接为准。</div>
+        </div>
+        <div class="submit-steps"><div class="submit-step"><div class="snum">1</div><div><b>把项目放到公开仓库</b><span>只要它能编译、能运行、能说明用到了 LingoFuse 的哪一部分。</span></div></div><div class="submit-step"><div class="snum">2</div><div><b>打开投稿模板</b><span>填写项目名、仓库地址、分类、一句话说明和语言标签；有截图就附上。</span></div></div><div class="submit-step"><div class="snum">3</div><div><b>进入集锦</b><span>维护者核对后加一张卡片，并链接回你的仓库。初始收录 15 个自有项目，社区作品区从第一条真实投稿开始生长。</span></div></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">LingoFuse Apps · 由 Z 系开源生态维护 · MIT</div>
+      <div class="footer-links"><a href="https://github.com/PassByYou888/LingoFuse" target="_blank" rel="noopener">LingoFuse 运行时</a><a href="https://github.com/PassByYou888/LingoFuse-Tools" target="_blank" rel="noopener">LingoFuse-Tools</a><a href="https://github.com/PassByYou888/Z-AgentHub" target="_blank" rel="noopener">Z-AgentHub</a><a href="https://zpascal.net/" target="_blank" rel="noopener">zpascal.net</a><a href="https://github.com/PassByYou888" target="_blank" rel="noopener">GitHub @PassByYou888</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>项目名称与截图归各自源码仓库所有；矢量插画为本集锦原创，不含水印。</span>
+      <span>© 2026 LingoFuse Apps</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

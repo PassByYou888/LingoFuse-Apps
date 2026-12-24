@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1222"/><stop offset="0.6" stop-color="#111A33"/><stop offset="1" stop-color="#0B1E2B"/>
+    </linearGradient>
+    <linearGradient id="hub" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F97316"/><stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBBF24" stop-opacity="0.65"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0.12"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg)"/>
+  <circle cx="1080" cy="160" r="320" fill="#F59E0B" opacity="0.08"/>
+  <circle cx="120" cy="700" r="280" fill="#38BDF8" opacity="0.08"/>
+
+  <g font-family="'Segoe UI', 'Microsoft YaHei', Arial, sans-serif">
+    <rect x="64" y="48" width="264" height="34" rx="17" fill="#2A1D0B" stroke="#FBBF24" stroke-opacity="0.65"/>
+    <text x="196" y="70" text-anchor="middle" fill="#FDE68A" font-size="16" font-weight="700" letter-spacing="1.8">AGENTHUB · CLIENT MATRIX</text>
+    <text x="62" y="140" fill="#F8FAFC" font-size="56" font-weight="800" letter-spacing="-1.5">One hub. 16 languages.</text>
+    <text x="64" y="184" fill="#A8C4DB" font-size="23">Official clients that speak the same LingoFuse server.</text>
+
+    <!-- left stats -->
+    <g filter="url(#shadow)">
+      <rect x="64" y="238" width="350" height="450" rx="28" fill="#0C1729" stroke="#2B4564" stroke-width="1.5"/>
+    </g>
+    <rect x="94" y="270" width="290" height="76" rx="18" fill="#1A160E" stroke="#F59E0B" stroke-opacity="0.5"/>
+    <text x="239" y="306" text-anchor="middle" fill="#FBBF24" font-size="16" font-weight="700" letter-spacing="1.6">NATIVE LINGOFUSE SERVER</text>
+    <text x="239" y="332" text-anchor="middle" fill="#F8FAFC" font-size="21" font-weight="800">Z-AgentHub</text>
+
+    <g font-family="'Cascadia Code', Consolas, monospace" font-size="20">
+      <text x="98" y="398" fill="#F8FAFC" font-size="42" font-weight="800">17</text>
+      <text x="180" y="398" fill="#9DB9D2" font-size="17" font-family="'Segoe UI', Arial, sans-serif">official client repos</text>
+      <text x="98" y="458" fill="#F8FAFC" font-size="42" font-weight="800">16</text>
+      <text x="180" y="458" fill="#9DB9D2" font-size="17" font-family="'Segoe UI', Arial, sans-serif">programming languages</text>
+      <text x="98" y="518" fill="#F8FAFC" font-size="42" font-weight="800">1</text>
+      <text x="180" y="518" fill="#9DB9D2" font-size="17" font-family="'Segoe UI', Arial, sans-serif">shared session model</text>
+    </g>
+    <rect x="94" y="564" width="290" height="88" rx="18" fill="#0A1F2E" stroke="#1E5A70"/>
+    <text x="114" y="594" fill="#7DD3FC" font-size="13" font-weight="700" letter-spacing="1.5">CAPABILITIES</text>
+    <text x="114" y="622" fill="#D6F3FF" font-size="16">MCP · sessions · orchestration</text>
+    <text x="114" y="644" fill="#D6F3FF" font-size="16">multimodal · provider gateway</text>
+
+    <!-- right client grid -->
+    <g filter="url(#shadow)">
+      <rect x="446" y="238" width="770" height="450" rx="28" fill="#0C1729" stroke="#2B4564" stroke-width="1.5"/>
+    </g>
+    <path d="M831 300 V644" stroke="url(#line)" stroke-width="4"/>
+    <circle cx="831" cy="300" r="9" fill="#FBBF24" filter="url(#glow)"/>
+
+    <!-- row 1 -->
+    <g font-family="'Cascadia Code', Consolas, monospace" font-size="19" font-weight="700">
+      <g><rect x="478" y="318" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="553" y="349" text-anchor="middle" fill="#E2F2FF">Pascal</text></g>
+      <g><rect x="648" y="318" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="723" y="349" text-anchor="middle" fill="#E2F2FF">Python</text></g>
+      <g><rect x="878" y="318" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="953" y="349" text-anchor="middle" fill="#E2F2FF">C++</text></g>
+      <g><rect x="1038" y="318" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="1113" y="349" text-anchor="middle" fill="#E2F2FF">C#</text></g>
+
+      <g><rect x="478" y="398" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="553" y="429" text-anchor="middle" fill="#E2F2FF">TypeScript</text></g>
+      <g><rect x="648" y="398" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="723" y="429" text-anchor="middle" fill="#E2F2FF">Go</text></g>
+      <g><rect x="878" y="398" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="953" y="429" text-anchor="middle" fill="#E2F2FF">Rust</text></g>
+      <g><rect x="1038" y="398" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="1113" y="429" text-anchor="middle" fill="#E2F2FF">Java</text></g>
+
+      <g><rect x="478" y="478" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="553" y="509" text-anchor="middle" fill="#E2F2FF">Kotlin</text></g>
+      <g><rect x="648" y="478" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="723" y="509" text-anchor="middle" fill="#E2F2FF">Ruby</text></g>
+      <g><rect x="878" y="478" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="953" y="509" text-anchor="middle" fill="#E2F2FF">Dart</text></g>
+      <g><rect x="1038" y="478" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="1113" y="509" text-anchor="middle" fill="#E2F2FF">Nim</text></g>
+
+      <g><rect x="478" y="558" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="553" y="589" text-anchor="middle" fill="#E2F2FF">Elixir</text></g>
+      <g><rect x="648" y="558" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="723" y="589" text-anchor="middle" fill="#E2F2FF">Julia</text></g>
+      <g><rect x="878" y="558" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="953" y="589" text-anchor="middle" fill="#E2F2FF">Zig</text></g>
+      <g><rect x="1038" y="558" width="150" height="48" rx="14" fill="#12243A" stroke="#3B5F80"/><text x="1113" y="589" text-anchor="middle" fill="#E2F2FF">R</text></g>
+    </g>
+    <text x="470" y="654" fill="#86A9C5" font-size="16">Same JSON contract · same session state · same tool registry</text>
+
+    <text x="64" y="742" fill="#94A3B8" font-size="18">17 client repositories · 16 languages · 110/110 tests on the hub</text>
+    <text x="1216" y="742" text-anchor="end" fill="#FDE68A" font-size="18" font-weight="700">github.com/PassByYou888/Z-AgentHub</text>
+  </g>
+</svg>

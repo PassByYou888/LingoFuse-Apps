@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LingoFuse Apps</title>
+<meta name="description" content="Curated gallery of real LingoFuse apps: Z-AgentHub, TTS, ASR, SAM3, zCaption, Laya, CTranslate2 and community builds.">
+<meta property="og:title" content="LingoFuse Apps">
+<meta property="og:description" content="Curated gallery of real LingoFuse apps: Z-AgentHub, TTS, ASR, SAM3, zCaption, Laya, CTranslate2 and community builds.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://passbyyou888.github.io/LingoFuse-Apps/en/">
+<meta property="og:image" content="https://passbyyou888.github.io/LingoFuse-Apps/assets/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://passbyyou888.github.io/LingoFuse-Apps/en/">
+<link rel="alternate" hreflang="zh-CN" href="https://passbyyou888.github.io/LingoFuse-Apps/">
+<link rel="alternate" hreflang="en" href="https://passbyyou888.github.io/LingoFuse-Apps/en/">
+<link rel="alternate" hreflang="x-default" href="https://passbyyou888.github.io/LingoFuse-Apps/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><span class="brand-mark">LF</span><span>LingoFuse <span style="color:#7dd3fc">Apps</span></span></a>
+    <nav class="nav-links"><a href="#gallery">Gallery</a><a href="#architecture">Architecture</a><a href="#quickstart">Quickstart</a><a href="#submit">Submit</a></nav>
+    <div class="nav-right">
+      <a class="pill-link" href="https://github.com/PassByYou888/LingoFuse-Apps" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="lang" href="../index.html">中文</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">LINGOFUSE ECOSYSTEM · CURATED SHOWCASE</span>
+          <h1>One runtime.<br><span class="grad">Many real applications.</span></h1>
+          <p class="hero-desc">A gallery of LingoFuse applications that compile, run and ship with real demos — from an agent hub to speech, vision, decision engines and translation nodes. Written in many languages, they talk through one IPC runtime.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#gallery">Explore apps ↓</a>
+            <a class="btn btn-warm" href="https://github.com/PassByYou888/LingoFuse-Apps/issues/new?template=submit-app.yml" target="_blank" rel="noopener">Submit your build ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/PassByYou888/LingoFuse-Apps" target="_blank" rel="noopener">GitHub repo</a>
+          </div>
+        </div>
+        <div>
+          <div class="hero-visual">
+<svg viewBox="0 0 620 620" role="img" aria-label="LingoFuse core connected to six application categories">
+  <defs>
+    <radialGradient id="hg1" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".34"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hg2" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#818cf8" stop-opacity=".30"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hcore" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <filter id="hs" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#020611" flood-opacity=".65"/>
+    </filter>
+    <filter id="hglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="310" cy="310" r="290" fill="url(#hg1)"/>
+  <circle cx="440" cy="140" r="190" fill="url(#hg2)"/>
+  <circle cx="310" cy="310" r="236" fill="none" stroke="#38bdf8" stroke-opacity=".18" stroke-width="1.5"/>
+  <circle cx="310" cy="310" r="174" fill="none" stroke="#22d3ee" stroke-opacity=".2" stroke-width="1.5" stroke-dasharray="6 11"/>
+  <g stroke="#38bdf8" stroke-opacity=".42" stroke-width="2">
+    <path d="M310 310 L310 105"/><path d="M310 310 L490 220"/><path d="M310 310 L490 448"/>
+    <path d="M310 310 L310 520"/><path d="M310 310 L130 448"/><path d="M310 310 L130 220"/>
+  </g>
+  <g font-family="'Segoe UI','Microsoft YaHei',Arial,sans-serif" text-anchor="middle">
+    <!-- nodes -->
+    <g filter="url(#hs)">
+      <rect x="220" y="30" width="180" height="62" rx="19" fill="#0d2236" stroke="#38bdf8" stroke-width="1.5"/>
+      <text x="310" y="58" fill="#f8fafc" font-size="18" font-weight="800">Agents</text>
+      <text x="310" y="79" fill="#7dd3fc" font-size="11.5">Z-AgentHub · MCP</text>
+
+      <rect x="430" y="170" width="168" height="62" rx="19" fill="#1b1733" stroke="#a78bfa" stroke-width="1.5"/>
+      <text x="514" y="198" fill="#f8fafc" font-size="18" font-weight="800">TTS</text>
+      <text x="514" y="219" fill="#c4b5fd" font-size="11.5">ipc:tts · WAV</text>
+
+      <rect x="430" y="400" width="168" height="62" rx="19" fill="#0b2730" stroke="#2dd4bf" stroke-width="1.5"/>
+      <text x="514" y="428" fill="#f8fafc" font-size="18" font-weight="800">ASR</text>
+      <text x="514" y="449" fill="#5eead4" font-size="11.5">ipc:asr · transcripts</text>
+
+      <rect x="220" y="492" width="180" height="62" rx="19" fill="#0e2038" stroke="#60a5fa" stroke-width="1.5"/>
+      <text x="310" y="520" fill="#f8fafc" font-size="18" font-weight="800">Vision</text>
+      <text x="310" y="541" fill="#93c5fd" font-size="11.5">SAM3 · zCaption</text>
+
+      <rect x="22" y="400" width="168" height="62" rx="19" fill="#241d12" stroke="#fbbf24" stroke-width="1.5"/>
+      <text x="106" y="428" fill="#f8fafc" font-size="18" font-weight="800">Decision</text>
+      <text x="106" y="449" fill="#fde68a" font-size="11.5">Laya · 250 demos</text>
+
+      <rect x="22" y="170" width="168" height="62" rx="19" fill="#241422" stroke="#fb7185" stroke-width="1.5"/>
+      <text x="106" y="198" fill="#f8fafc" font-size="18" font-weight="800">Translate</text>
+      <text x="106" y="219" fill="#fecdd3" font-size="11.5">ipc:ct2 · OPUS-MT</text>
+    </g>
+    <!-- core -->
+    <g filter="url(#hs)">
+      <circle cx="310" cy="310" r="98" fill="#08192a" stroke="url(#hcore)" stroke-width="3"/>
+      <circle cx="310" cy="310" r="80" fill="none" stroke="#22d3ee" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 8"/>
+      <circle cx="310" cy="310" r="10" fill="#5eead4" filter="url(#hglow)"/>
+      <text x="310" y="302" fill="#f8fafc" font-size="27" font-weight="900">LingoFuse</text>
+      <text x="310" y="328" fill="#7dd3fc" font-size="12.5" font-family="'Cascadia Code',Consolas,monospace">LF_Call · C ABI</text>
+      <text x="310" y="351" fill="#a5b4fc" font-size="11.5" font-weight="800" letter-spacing="1.2">ONE RUNTIME</text>
+    </g>
+  </g>
+</svg>
+</div>
+          <div class="hero-caption">One core, many shapes of application</div>
+        </div>
+      </div>
+      <div class="stats"><div class="stat"><b>15</b><span>curated builds</span></div><div class="stat"><b>6</b><span>categories</span></div><div class="stat"><b>16</b><span>languages</span></div><div class="stat"><b>1</b><span>runtime</span></div></div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">EXPLORE THE GALLERY</span>
+        <h2>Browse by category</h2>
+        <p class="section-desc">Open any card to jump straight to the source repository. Screenshots come from real project demos; projects without screenshots use original watermark-free vector artwork.</p>
+      </div>
+      <div class="controls">
+        <div class="filters"><button class="chip active" type="button" data-filter="all">All<span class="cnt">16</span></button><button class="chip" type="button" data-filter="agents">Agents &amp; Tooling<span class="cnt">3</span></button><button class="chip" type="button" data-filter="tts">Text-to-Speech<span class="cnt">4</span></button><button class="chip" type="button" data-filter="asr">Speech Recognition<span class="cnt">4</span></button><button class="chip" type="button" data-filter="vision">Vision &amp; Captioning<span class="cnt">2</span></button><button class="chip" type="button" data-filter="decision">Decision &amp; Translation<span class="cnt">2</span></button><button class="chip" type="button" data-filter="community">Community<span class="cnt">1</span></button></div>
+        <div class="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9ab2ca" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>
+          <input id="search" type="search" placeholder="Search apps, endpoints or technical keywords…" aria-label="Search apps, endpoints or technical keywords…">
+        </div>
+      </div>
+      <div class="result-line"><span>Showing <b id="count">16</b> / 16 projects</span></div>
+      <div class="grid" id="grid">
+      <article class="card" data-cat="agents" data-search="z-agenthub agent server native lingofuse server and desktop console with mcp, sessions, orchestration, multimodal input and 16 official language clients. agents &amp; tooling z-agenthub agent runtime mcp desktop gui python + pascal">
+        <div class="card-media">
+          <img src="../assets/shots/z-agenthub.png" alt="Z-AgentHub Agent Server" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#FBBF24"></i>Agents &amp; Tooling</span>
+            <span class="badge-right">110/110 tests</span>
+          </div>
+          <h3 class="card-title">Z-AgentHub Agent Server</h3>
+          <p class="card-desc">Native LingoFuse server and desktop console with MCP, sessions, orchestration, multimodal input and 16 official language clients.</p>
+          <div class="tags"><span class="tag">Agent runtime</span><span class="tag">MCP</span><span class="tag">desktop GUI</span><span class="tag">Python + Pascal</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/Z-AgentHub" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="agents" data-search="lingofuse-tools interface generator one pascal unit or c header generates 26 abi, 29 json abi and 26 mcp targets with tests, build scripts and documentation. agents &amp; tooling lingofuse-tools codegen 26 abi 29 json abi 26 mcp">
+        <div class="card-media">
+          <img src="../assets/covers/lingofuse-tools.svg" alt="LingoFuse-Tools Interface Generator" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#FBBF24"></i>Agents &amp; Tooling</span>
+            <span class="badge-right">One source · zero drift</span>
+          </div>
+          <h3 class="card-title">LingoFuse-Tools Interface Generator</h3>
+          <p class="card-desc">One Pascal unit or C header generates 26 ABI, 29 JSON ABI and 26 MCP targets with tests, build scripts and documentation.</p>
+          <div class="tags"><span class="tag">Codegen</span><span class="tag">26 ABI</span><span class="tag">29 JSON ABI</span><span class="tag">26 MCP</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/LingoFuse-Tools" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="agents" data-search="official agent client matrix 17 official client repositories across 16 languages, sharing z-agenthub session state, tool registry and one json contract. agents &amp; tooling agent-clients pascal python c++ 16 languages">
+        <div class="card-media">
+          <img src="../assets/covers/agent-clients.svg" alt="Official Agent Client Matrix" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#FBBF24"></i>Agents &amp; Tooling</span>
+            <span class="badge-right">17 repos · 16 languages</span>
+          </div>
+          <h3 class="card-title">Official Agent Client Matrix</h3>
+          <p class="card-desc">17 official client repositories across 16 languages, sharing Z-AgentHub session state, tool registry and one JSON contract.</p>
+          <div class="tags"><span class="tag">Pascal</span><span class="tag">Python</span><span class="tag">C++</span><span class="tag">16 languages</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/Z-AgentHub#official-clients" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="tts" data-search="tts-lf multi-engine speech node unified text-to-speech node on ipc:tts: one text / engine / voice / speed api, eight verified engines, wav output, pascal client and lcl demos. text-to-speech tts-lf ipc:tts 8 engines wav lazarus lcl">
+        <div class="card-media">
+          <img src="../assets/shots/tts-lf.jpg" alt="TTS-LF Multi-Engine Speech Node" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#A78BFA"></i>Text-to-Speech</span>
+            <span class="badge-right">8 engines enabled</span>
+          </div>
+          <h3 class="card-title">TTS-LF Multi-Engine Speech Node</h3>
+          <p class="card-desc">Unified text-to-speech node on ipc:tts: one text / engine / voice / speed API, eight verified engines, WAV output, Pascal client and LCL demos.</p>
+          <div class="tags"><span class="tag">ipc:tts</span><span class="tag">8 engines</span><span class="tag">WAV</span><span class="tag">Lazarus LCL</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/TTS-LF" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="tts" data-search="ztts-kokoro standalone backend kokoro-82m v1.1 multilingual onnx: 103 voices at 24 khz, cpu inference, exposed through ipc:tts. text-to-speech ztts-kokoro kokoro-82m 103 voices cpu onnx">
+        <div class="card-media">
+          <img src="../assets/covers/ztts-kokoro.svg" alt="zTTS-Kokoro Standalone Backend" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#A78BFA"></i>Text-to-Speech</span>
+            <span class="badge-right">10/10 self-test</span>
+          </div>
+          <h3 class="card-title">zTTS-Kokoro Standalone Backend</h3>
+          <p class="card-desc">Kokoro-82M v1.1 multilingual ONNX: 103 voices at 24 kHz, CPU inference, exposed through ipc:tts.</p>
+          <div class="tags"><span class="tag">Kokoro-82M</span><span class="tag">103 voices</span><span class="tag">CPU</span><span class="tag">ONNX</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zTTS-Kokoro" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="tts" data-search="ztts-melotts chinese backend standalone melotts chinese backend with cpu/cuda paths, responsive webui, batch synthesis and a 10-check pascal self-test. text-to-speech ztts-melotts melotts chinese webui batch">
+        <div class="card-media">
+          <img src="../assets/shots/ztts-melotts.jpg" alt="zTTS-MeloTTS Chinese Backend" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#A78BFA"></i>Text-to-Speech</span>
+            <span class="badge-right">CPU + CUDA</span>
+          </div>
+          <h3 class="card-title">zTTS-MeloTTS Chinese Backend</h3>
+          <p class="card-desc">Standalone MeloTTS Chinese backend with CPU/CUDA paths, responsive WebUI, batch synthesis and a 10-check Pascal self-test.</p>
+          <div class="tags"><span class="tag">MeloTTS</span><span class="tag">Chinese</span><span class="tag">WebUI</span><span class="tag">Batch</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zTTS-MeloTTS" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="tts" data-search="ztts-cosyvoice2 zero-shot voice standalone cosyvoice2-0.5b backend with a built-in reference voice for text-only synthesis or reference-audio zero-shot cloning, plus linux scripts. text-to-speech ztts-cosyvoice2 cosyvoice2 zero-shot 24 khz linux scripts">
+        <div class="card-media">
+          <img src="../assets/shots/ztts-cosyvoice2.jpg" alt="zTTS-CosyVoice2 Zero-Shot Voice" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#A78BFA"></i>Text-to-Speech</span>
+            <span class="badge-right">24 kHz WAV</span>
+          </div>
+          <h3 class="card-title">zTTS-CosyVoice2 Zero-Shot Voice</h3>
+          <p class="card-desc">Standalone CosyVoice2-0.5B backend with a built-in reference voice for text-only synthesis or reference-audio zero-shot cloning, plus Linux scripts.</p>
+          <div class="tags"><span class="tag">CosyVoice2</span><span class="tag">Zero-shot</span><span class="tag">24 kHz</span><span class="tag">Linux scripts</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zTTS-CosyVoice2" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="asr" data-search="zasr-sensevoice multilingual asr standalone sensevoicesmall service with language detection, itn, emotion and audio-event tags, webui, batch transcription and pascal client. speech recognition zasr-sensevoice sensevoicesmall ipc:asr emotion tags cpu/cuda">
+        <div class="card-media">
+          <img src="../assets/shots/zasr-sensevoice.jpg" alt="zASR-SenseVoice Multilingual ASR" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#2DD4BF"></i>Speech Recognition</span>
+            <span class="badge-right">10/10 self-test</span>
+          </div>
+          <h3 class="card-title">zASR-SenseVoice Multilingual ASR</h3>
+          <p class="card-desc">Standalone SenseVoiceSmall service with language detection, ITN, emotion and audio-event tags, WebUI, batch transcription and Pascal client.</p>
+          <div class="tags"><span class="tag">SenseVoiceSmall</span><span class="tag">ipc:asr</span><span class="tag">Emotion tags</span><span class="tag">CPU/CUDA</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zASR-SenseVoice" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="asr" data-search="zasr-whispercpp offline asr whisper large-v3-turbo ggml running offline through whisper.cpp: cpu f16, built-in audio decoding, confidence and segment timestamps. speech recognition zasr-whispercpp whisper.cpp 100+ languages cpu f16 timestamps">
+        <div class="card-media">
+          <img src="../assets/shots/zasr-whispercpp.jpg" alt="zASR-WhisperCPP Offline ASR" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#2DD4BF"></i>Speech Recognition</span>
+            <span class="badge-right">101 language values</span>
+          </div>
+          <h3 class="card-title">zASR-WhisperCPP Offline ASR</h3>
+          <p class="card-desc">Whisper large-v3-turbo GGML running offline through whisper.cpp: CPU f16, built-in audio decoding, confidence and segment timestamps.</p>
+          <div class="tags"><span class="tag">whisper.cpp</span><span class="tag">100+ languages</span><span class="tag">CPU f16</span><span class="tag">Timestamps</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zASR-WhisperCPP" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="asr" data-search="zasr-qwen3-asr 1.7b offline qwen3-asr 1.7b service: 30+ languages, automatic detection and context hints, verified on cpu and cuda under the same ipc:asr contract. speech recognition zasr-qwen3 qwen3-asr 30+ languages context prompt pytorch">
+        <div class="card-media">
+          <img src="../assets/shots/zasr-qwen3.jpg" alt="zASR-Qwen3-ASR 1.7B" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#2DD4BF"></i>Speech Recognition</span>
+            <span class="badge-right">30+ languages</span>
+          </div>
+          <h3 class="card-title">zASR-Qwen3-ASR 1.7B</h3>
+          <p class="card-desc">Offline Qwen3-ASR 1.7B service: 30+ languages, automatic detection and context hints, verified on CPU and CUDA under the same ipc:asr contract.</p>
+          <div class="tags"><span class="tag">Qwen3-ASR</span><span class="tag">30+ languages</span><span class="tag">Context prompt</span><span class="tag">PyTorch</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zASR-Qwen3-ASR" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="asr" data-search="zasr-fireredasr2 fireredasr2-aed single backend for mandarin, 20+ dialects and accents, english and code-switching, with batch demo and cpu/cuda self-tests. speech recognition zasr-firered fireredasr2 dialects code-switching batch">
+        <div class="card-media">
+          <img src="../assets/shots/zasr-firered.jpg" alt="zASR-FireRedASR2" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#2DD4BF"></i>Speech Recognition</span>
+            <span class="badge-right">20+ dialects</span>
+          </div>
+          <h3 class="card-title">zASR-FireRedASR2</h3>
+          <p class="card-desc">FireRedASR2-AED single backend for Mandarin, 20+ dialects and accents, English and code-switching, with batch demo and CPU/CUDA self-tests.</p>
+          <div class="tags"><span class="tag">FireRedASR2</span><span class="tag">Dialects</span><span class="tag">Code-switching</span><span class="tag">Batch</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zASR-FireRedASR2" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <div class="extras" data-extra="asr">Also in this series:<a href="https://github.com/PassByYou888/zASR-Whisper" target="_blank" rel="noopener">zASR-Whisper</a><a href="https://github.com/PassByYou888/zASR-sherpa-onnx" target="_blank" rel="noopener">zASR-sherpa-onnx</a><a href="https://github.com/PassByYou888/zASR-vosk-api" target="_blank" rel="noopener">zASR-vosk-api</a></div>
+      <article class="card" data-cat="vision" data-search="sam3.pascal concept segmentation pure pascal client stack with a c++ ggml/gguf engine: text, point and box prompts, six z.sam3 units and 61 delphi &amp; lazarus demos. vision &amp; captioning sam3 sam3 6 client units 61 demos ipc sam3_api">
+        <div class="card-media">
+          <img src="../assets/covers/sam3.svg" alt="SAM3.Pascal Concept Segmentation" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#38BDF8"></i>Vision &amp; Captioning</span>
+            <span class="badge-right">59 real screenshots</span>
+          </div>
+          <h3 class="card-title">SAM3.Pascal Concept Segmentation</h3>
+          <p class="card-desc">Pure Pascal client stack with a C++ ggml/GGUF engine: text, point and box prompts, six Z.Sam3 units and 61 Delphi &amp; Lazarus demos.</p>
+          <div class="tags"><span class="tag">SAM3</span><span class="tag">6 client units</span><span class="tag">61 demos</span><span class="tag">ipc sam3_api</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/SAM3.Pascal" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="vision" data-search="zcaption-lf local image captioning image-to-caption service on ipc:caption: seven models across florence-2, blip, ofa-cn and mplug, chinese and english captions, three verified demos. vision &amp; captioning zcaption florence-2 blip ofa-cn mplug">
+        <div class="card-media">
+          <img src="../assets/shots/zcaption.jpg" alt="zCaption-LF Local Image Captioning" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#38BDF8"></i>Vision &amp; Captioning</span>
+            <span class="badge-right">7 models · 18/18 smoke</span>
+          </div>
+          <h3 class="card-title">zCaption-LF Local Image Captioning</h3>
+          <p class="card-desc">Image-to-caption service on ipc:caption: seven models across Florence-2, BLIP, OFA-CN and mPLUG, Chinese and English captions, three verified demos.</p>
+          <div class="tags"><span class="tag">Florence-2</span><span class="tag">BLIP</span><span class="tag">OFA-CN</span><span class="tag">mPLUG</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/zCaption-LF" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="decision" data-search="layaforpascal decision engine pure pascal client stack for the laya decision engine: eight core units, lingofuse ipc/http bridges and 250 delphi/lazarus demos across statistics, or, scheduling and public services. decision &amp; translation laya decision engine 8 units 250 demos ipc + http">
+        <div class="card-media">
+          <img src="../assets/shots/laya.png" alt="LayaForPascal Decision Engine" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#FB7185"></i>Decision &amp; Translation</span>
+            <span class="badge-right">250 demos</span>
+          </div>
+          <h3 class="card-title">LayaForPascal Decision Engine</h3>
+          <p class="card-desc">Pure Pascal client stack for the Laya decision engine: eight core units, LingoFuse IPC/HTTP bridges and 250 Delphi/Lazarus demos across statistics, OR, scheduling and public services.</p>
+          <div class="tags"><span class="tag">Decision engine</span><span class="tag">8 units</span><span class="tag">250 demos</span><span class="tag">IPC + HTTP</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/LayaForPascal" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card" data-cat="decision" data-search="ctranslate2-lf local translation ctranslate2 4.9.4 + opus-mt english–chinese translation node on ipc:ct2: selectable cpu/cuda backends, c++ server and pascal/lazarus client. decision &amp; translation ctranslate2 ctranslate2 opus-mt cpu/cuda ipc:ct2">
+        <div class="card-media">
+          <img src="../assets/shots/ctranslate2.jpg" alt="CTranslate2-LF Local Translation" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#FB7185"></i>Decision &amp; Translation</span>
+            <span class="badge-right">8/8 self-check pass</span>
+          </div>
+          <h3 class="card-title">CTranslate2-LF Local Translation</h3>
+          <p class="card-desc">CTranslate2 4.9.4 + OPUS-MT English–Chinese translation node on ipc:ct2: selectable CPU/CUDA backends, C++ server and Pascal/Lazarus client.</p>
+          <div class="tags"><span class="tag">CTranslate2</span><span class="tag">OPUS-MT</span><span class="tag">CPU/CUDA</span><span class="tag">ipc:ct2</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/CTranslate2-LF" target="_blank" rel="noopener">
+            <span>View repository</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      <article class="card community" data-cat="community" data-search="your project here an app, binding, tool, demo or experiment built on lingofuse. a public repo and one-line description are enough; no screenshot? we will draw one. community community open call issue template community">
+        <div class="card-media">
+          <img src="../assets/covers/community.svg" alt="Your Project Here" loading="lazy" decoding="async">
+        </div>
+        <div class="card-body">
+          <div class="card-meta">
+            <span class="cat-badge"><i class="cat-dot" style="background:#F472B6"></i>Community</span>
+            <span class="badge-right">Open call</span>
+          </div>
+          <h3 class="card-title">Your Project Here</h3>
+          <p class="card-desc">An app, binding, tool, demo or experiment built on LingoFuse. A public repo and one-line description are enough; no screenshot? We will draw one.</p>
+          <div class="tags"><span class="tag">Open call</span><span class="tag">Issue template</span><span class="tag">Community</span></div>
+          <a class="card-link" href="https://github.com/PassByYou888/LingoFuse-Apps/issues/new?template=submit-app.yml" target="_blank" rel="noopener">
+            <span>Open submission template</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </article>
+      </div>
+      <div class="empty" id="empty">No projects matched. Try another keyword.</div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="architecture">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">UNDER THE HOOD</span>
+        <h2>How do these apps talk to each other?</h2>
+        <p class="section-desc">They share three layers of LingoFuse: a flat C ABI facade, the application runtime and the C4 tunnel transport. Write a service once in Pascal, then call it from Python, C++, C#, TypeScript, Go, Rust and more with one JSON envelope.</p>
+      </div>
+      <div class="arch-panel">
+        <div class="flow">
+          <div class="flow-box"><h4>Applications</h4><div class="flow-items"><span>Z-AgentHub</span><span>TTS-LF</span><span>zASR-*</span><span>SAM3.Pascal</span><span>LayaForPascal</span><span>zCaption-LF</span><span>CTranslate2-LF</span></div></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-box"><h4>LingoFuse runtime</h4><div class="flow-items"><span>Z.LingoFuse_Export.pas</span><span>Z.LingoFuse_Core.pas</span><span>Z.Net.C4.LingoFuse.pas</span></div><p style="margin-top:10px">C ABI facade · TLF_App runtime · C4 tunnel transport · LF_Call bridge</p></div>
+          <div class="flow-arrow">→</div>
+          <div class="flow-box"><h4>Clients</h4><div class="flow-items"><span>Pascal</span><span>Python</span><span>C++</span><span>C#</span><span>TypeScript</span><span>Go</span><span>Rust</span><span>16 languages</span></div></div>
+        </div>
+        <div class="arch-cards"><div class="arch-card"><div class="num">01 · C ABI facade</div><h3><code>Z.LingoFuse_Export.pas</code></h3><p>Every cross-language interface passes only Pointer / int64 / pansichar — no records, no objects, no managed strings. cdecl exports plus opaque handles make FFI possible from any language.</p></div><div class="arch-card"><div class="num">02 · Application runtime</div><h3><code>Z.LingoFuse_Core.pas</code></h3><p>TLF_App manages modes, argument-memory helpers and service lifecycle. Each capability is registered as a named endpoint; callers only need the endpoint and API names.</p></div><div class="arch-card"><div class="num">03 · C4 tunnel transport</div><h3><code>Z.Net.C4.LingoFuse.pas</code></h3><p>TC40_LF_Service, TC40_LF_SendTunnel and TC40_LF_RecvTunnel handle local and cross-process communication. Clients call LF_Call with a binary request and receive JSON results plus PNG / WAV artifacts.</p></div></div>
+        <div class="toolchain">
+          <div class="toolchain-title">Interface generation · LingoFuse-Tools<small>One declaration, zero IDL, zero drift</small></div>
+          <div class="toolchain-steps"><div class="toolchain-step"><b>pascal_c_to_abi</b>26 ABI targets</div><div class="toolchain-step"><b>pascal_c_to_json_abi</b>29 JSON ABI targets</div><div class="toolchain-step"><b>pascal_c_to_mcp</b>26 MCP targets</div></div>
+        </div>
+        <div class="endpoint-note">
+          <b style="color:#9ec9e5;font-weight:700">Shipped service endpoints:</b>
+          <code>ipc:tts</code><code>ipc:asr</code><code>ipc:caption</code><code>ipc:ct2</code><code>ipc:laya_service</code><code>sam3_api</code>
+          <span>· Native endpoints — no inference engine linked into your app</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="quickstart">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">QUICKSTART</span>
+        <h2>Three steps to any language</h2>
+      </div>
+      <div class="steps-grid"><div class="step"><div class="step-num">1</div><h3>Clone the foundation</h3><p>Fetch LingoFuse and LingoFuse-Tools. The first is the cross-language IPC runtime; the second generates call code, tests, build scripts and docs for every target language from one declaration.</p><pre class="code">git clone https://github.com/PassByYou888/LingoFuse
+git clone https://github.com/PassByYou888/LingoFuse-Tools</pre></div><div class="step"><div class="step-num">2</div><h3>Generate interfaces</h3><p>Run pascal_c_to_abi, pascal_c_to_json_abi or pascal_c_to_mcp as needed. Change the declaration, regenerate, and every target refreshes together — no language variant silently drifts.</p><pre class="code">pascal_c_to_abi
+pascal_c_to_json_abi
+pascal_c_to_mcp</pre></div><div class="step"><div class="step-num">3</div><h3>Register an endpoint and call it</h3><p>Services start behind named endpoints; clients in any language call them through LingoFuse&#x27;s JSON envelope. Callers never link an inference DLL and never care whether the backend is Python, C++ or Pascal.</p><pre class="code">ipc:tts       unified speech synthesis
+ipc:asr       unified speech recognition
+ipc:caption   image captioning
+ipc:ct2       English / Chinese translation</pre></div></div>
+    </div>
+  </section>
+
+  <section id="submit">
+    <div class="wrap">
+      <div class="submit-panel">
+        <div>
+          <span class="kicker" style="border-color:rgba(251,113,133,.4);color:#fecdd3;background:rgba(48,20,35,.55)">COMMUNITY · OPEN CALL</span>
+          <h2>Building something with LingoFuse?</h2>
+          <p class="section-desc">It does not have to be a polished product. A CLI, a plugin, a language binding, a strange experiment — all are welcome. Share a public repo, a one-line description and a screenshot; if you have no screenshot, we will draw one for you.</p>
+          <div class="submit-actions">
+            <a class="btn btn-warm" href="https://github.com/PassByYou888/LingoFuse-Apps/issues/new?template=submit-app.yml" target="_blank" rel="noopener">Open submission issue template ↗</a>
+            <a class="btn btn-ghost" href="https://github.com/PassByYou888/LingoFuse-Apps" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+          <div class="submit-note">No invented community cases. Every community entry must have a real repository and public link.</div>
+        </div>
+        <div class="submit-steps"><div class="submit-step"><div class="snum">1</div><div><b>Publish the project</b><span>It only needs to compile, run, and explain which part of LingoFuse it uses.</span></div></div><div class="submit-step"><div class="snum">2</div><div><b>Open the submission template</b><span>Fill in project name, repo URL, category, one-line description and language tags; attach a screenshot if available.</span></div></div><div class="submit-step"><div class="snum">3</div><div><b>Get featured</b><span>A maintainer verifies it, adds a card and links back to your repository. The gallery starts with 15 first-party projects; the community section grows from real submissions.</span></div></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">LingoFuse Apps · maintained by the Z open-source ecosystem · MIT</div>
+      <div class="footer-links"><a href="https://github.com/PassByYou888/LingoFuse" target="_blank" rel="noopener">LingoFuse runtime</a><a href="https://github.com/PassByYou888/LingoFuse-Tools" target="_blank" rel="noopener">LingoFuse-Tools</a><a href="https://github.com/PassByYou888/Z-AgentHub" target="_blank" rel="noopener">Z-AgentHub</a><a href="https://zpascal.net/" target="_blank" rel="noopener">zpascal.net</a><a href="https://github.com/PassByYou888" target="_blank" rel="noopener">GitHub @PassByYou888</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>Project names and screenshots belong to their respective repositories. Vector illustrations are original to this gallery and carry no watermark.</span>
+      <span>© 2026 LingoFuse Apps</span>
+    </div>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

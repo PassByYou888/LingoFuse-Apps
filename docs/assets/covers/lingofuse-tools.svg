@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" width="1280" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081426"/><stop offset="0.6" stop-color="#0B1B31"/><stop offset="1" stop-color="#101330"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#93C5FD" stroke-opacity="0.055"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg)"/>
+  <rect width="1280" height="800" fill="url(#grid)"/>
+  <circle cx="1130" cy="110" r="260" fill="#6366F1" opacity="0.12"/>
+  <circle cx="100" cy="720" r="260" fill="#0EA5E9" opacity="0.10"/>
+
+  <g font-family="'Segoe UI', 'Microsoft YaHei', Arial, sans-serif">
+    <rect x="64" y="48" width="276" height="34" rx="17" fill="#10273F" stroke="#38BDF8" stroke-opacity="0.6"/>
+    <text x="202" y="70" text-anchor="middle" fill="#7DD3FC" font-size="16" font-weight="700" letter-spacing="1.8">INTERFACE · GENERATION</text>
+    <text x="62" y="146" fill="#F8FAFC" font-size="62" font-weight="800" letter-spacing="-1.5">LingoFuse-Tools</text>
+    <text x="64" y="190" fill="#A8C4DB" font-size="23">One declaration. Every target. Zero interface drift.</text>
+
+    <!-- left declaration card -->
+    <g filter="url(#shadow)">
+      <rect x="64" y="250" width="420" height="404" rx="26" fill="#0A1628" stroke="#2C4C6C" stroke-width="1.5"/>
+    </g>
+    <text x="94" y="294" fill="#7DD3FC" font-size="14" font-weight="700" letter-spacing="2">ONE SOURCE OF TRUTH</text>
+    <rect x="94" y="316" width="360" height="250" rx="16" fill="#060E1B" stroke="#1E3A52"/>
+    <g font-family="'Cascadia Code', Consolas, monospace" font-size="19">
+      <text x="116" y="354" fill="#64748B">unit MathAPI;</text>
+      <text x="116" y="392" fill="#93C5FD">function</text><text x="238" y="392" fill="#E2E8F0">Add(</text>
+      <text x="116" y="426" fill="#FDE68A">  a, b: Integer</text>
+      <text x="116" y="460" fill="#E2E8F0">): Integer; cdecl;</text>
+      <text x="116" y="502" fill="#64748B">// callable from</text>
+      <text x="116" y="536" fill="#5EEAD4">// every target language</text>
+    </g>
+    <rect x="94" y="586" width="360" height="42" rx="12" fill="#0F253A" stroke="#2F6382"/>
+    <text x="274" y="613" text-anchor="middle" fill="#BAE6FD" font-size="15" font-family="'Cascadia Code', Consolas, monospace">Z.LingoFuse_Export.pas</text>
+
+    <!-- branching lines -->
+    <path d="M484 396 C560 396 560 358 636 358" fill="none" stroke="url(#edge)" stroke-width="3" opacity="0.85"/>
+    <path d="M484 412 C560 412 560 492 636 492" fill="none" stroke="url(#edge)" stroke-width="3" opacity="0.85"/>
+    <path d="M484 428 C560 428 560 626 636 626" fill="none" stroke="url(#edge)" stroke-width="3" opacity="0.85"/>
+    <circle cx="484" cy="412" r="8" fill="#22D3EE"/>
+
+    <!-- right targets -->
+    <g filter="url(#shadow)">
+      <rect x="646" y="284" width="570" height="140" rx="24" fill="#0B1A2D" stroke="#2A4C6B"/>
+    </g>
+    <rect x="674" y="312" width="52" height="52" rx="14" fill="url(#accent)"/>
+    <text x="700" y="347" text-anchor="middle" fill="#04111F" font-size="24" font-weight="900">A</text>
+    <text x="750" y="338" fill="#F8FAFC" font-size="30" font-weight="800">26 ABI targets</text>
+    <text x="750" y="372" fill="#9DB9D2" font-size="18">C ABI · cdecl · flat handles</text>
+    <text x="1184" y="358" text-anchor="end" fill="#67E8F9" font-size="16" font-family="'Cascadia Code', Consolas, monospace">pascal_c_to_abi</text>
+
+    <g filter="url(#shadow)">
+      <rect x="646" y="444" width="570" height="140" rx="24" fill="#0B1A2D" stroke="#2A4C6B"/>
+    </g>
+    <rect x="674" y="472" width="52" height="52" rx="14" fill="#A78BFA"/>
+    <text x="700" y="507" text-anchor="middle" fill="#160B36" font-size="24" font-weight="900">J</text>
+    <text x="750" y="498" fill="#F8FAFC" font-size="30" font-weight="800">29 JSON ABI targets</text>
+    <text x="750" y="532" fill="#9DB9D2" font-size="18">typed JSON calls · 29 targets</text>
+    <text x="1184" y="518" text-anchor="end" fill="#C4B5FD" font-size="16" font-family="'Cascadia Code', Consolas, monospace">pascal_c_to_json_abi</text>
+
+    <g filter="url(#shadow)">
+      <rect x="646" y="604" width="570" height="140" rx="24" fill="#0B1A2D" stroke="#2A4C6B"/>
+    </g>
+    <rect x="674" y="632" width="52" height="52" rx="14" fill="#34D399"/>
+    <text x="700" y="667" text-anchor="middle" fill="#052E22" font-size="24" font-weight="900">M</text>
+    <text x="750" y="658" fill="#F8FAFC" font-size="30" font-weight="800">26 MCP targets</text>
+    <text x="750" y="692" fill="#9DB9D2" font-size="18">tool providers for agent runtimes</text>
+    <text x="1184" y="678" text-anchor="end" fill="#6EE7B7" font-size="16" font-family="'Cascadia Code', Consolas, monospace">pascal_c_to_mcp</text>
+
+    <text x="64" y="742" fill="#94A3B8" font-size="18">Generated service, call, tests, build scripts &amp; docs stay in lockstep.</text>
+    <text x="1216" y="742" text-anchor="end" fill="#7DD3FC" font-size="18" font-weight="700">MIT · zero IDL</text>
+  </g>
+</svg>
