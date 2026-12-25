@@ -1,5 +1,9 @@
 # LingoFuse Apps · Showcase
 
+> **Z-series open-source navigation**: this project is part of the Z-series open-source ecosystem. Project entry [passbyyou888.github.io/LingoFuse-Apps/](https://passbyyou888.github.io/LingoFuse-Apps/) · Capability and download overview [zpascal.net](https://zpascal.net/) · Desktop workbench [Z-Studio](https://zpascal.net/zstudio.html) · GitHub [@PassByYou888](https://github.com/PassByYou888) · Feedback [Issues](https://github.com/PassByYou888/LingoFuse-Apps/issues)
+
+> Chinese version: [README.md](README.md) | English version: [README_en.md](README_en.md)
+
 > **Real applications built on one cross-language runtime.** Every entry compiles, runs and ships with a demo.
 
 [![LingoFuse Apps](docs/assets/banner.png)](https://passbyyou888.github.io/LingoFuse-Apps/en/)
