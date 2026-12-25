@@ -8,7 +8,7 @@
 
 [![LingoFuse Apps](docs/assets/banner.png)](https://passbyyou888.github.io/LingoFuse-Apps/)
 
-**中文** | [English](README_en.md) | [在线图库](https://passbyyou888.github.io/LingoFuse-Apps/) | [提交你的项目](https://github.com/PassByYou888/LingoFuse-Apps/issues/new?template=submit-app.yml)
+**中文** | [在线图库](https://passbyyou888.github.io/LingoFuse-Apps/) | [提交你的项目](https://github.com/PassByYou888/LingoFuse-Apps/issues/new?template=submit-app.yml)
 
 [LingoFuse](https://github.com/PassByYou888/LingoFuse) · [LingoFuse-Tools](https://github.com/PassByYou888/LingoFuse-Tools) · [Z-AgentHub](https://github.com/PassByYou888/Z-AgentHub) · [zpascal.net](https://zpascal.net/)
 
