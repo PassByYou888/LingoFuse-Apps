@@ -1,5 +1,9 @@
 # LingoFuse Apps · 应用集锦
 
+> **Z 系开源项目导航**：本项目属于 Z 系开源生态。项目入口 [passbyyou888.github.io/LingoFuse-Apps/](https://passbyyou888.github.io/LingoFuse-Apps/) · 能力与下载总览 [zpascal.net](https://zpascal.net/) · 桌面工作台 [Z-Studio](https://zpascal.net/zstudio.html) · 开源主页 [GitHub @PassByYou888](https://github.com/PassByYou888) · 问题反馈 [Issues](https://github.com/PassByYou888/LingoFuse-Apps/issues)
+
+> 中文版：[README.md](README.md) | English version: [README_en.md](README_en.md)
+
 > **一个跨语言运行时上的真实应用。** 只收录能编译、能运行、有演示的项目。
 
 [![LingoFuse Apps](docs/assets/banner.png)](https://passbyyou888.github.io/LingoFuse-Apps/)
