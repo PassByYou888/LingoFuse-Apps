@@ -4,7 +4,7 @@
 
 [![LingoFuse Apps](docs/assets/banner.png)](https://passbyyou888.github.io/LingoFuse-Apps/en/)
 
-[中文](README.md) | **English** | [Live gallery](https://passbyyou888.github.io/LingoFuse-Apps/en/) | [Submit your app](https://github.com/PassByYou888/LingoFuse-Apps/issues/new?template=submit-app.yml)
+[Chinese](README.md) | **English** | [Live gallery](https://passbyyou888.github.io/LingoFuse-Apps/en/) | [Submit your app](https://github.com/PassByYou888/LingoFuse-Apps/issues/new?template=submit-app.yml)
 
 [LingoFuse](https://github.com/PassByYou888/LingoFuse) · [LingoFuse-Tools](https://github.com/PassByYou888/LingoFuse-Tools) · [Z-AgentHub](https://github.com/PassByYou888/Z-AgentHub) · [zpascal.net](https://zpascal.net/)
 
